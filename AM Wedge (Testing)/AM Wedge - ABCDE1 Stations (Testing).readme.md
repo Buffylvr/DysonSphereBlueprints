@@ -1,0 +1,4 @@
+<!-- dsp-readme-source-hash: 2f19c244e5468ae5 -->
+# AM Wedge - ABCDE1 Stations (Testing)
+
+Antimatter wedge A-D + E1: three ILS at row 67 (TEST: every slot is supply). West x 22.1: photons, Si, acid, Ti ore. Middle x 51: iron ore, proliferator, fire ice, coal, Dark Fog matrix. East x 93.6: copper ore, rods, hydrogen, deuterium, warpers. Every ore leaves through a coater (row 62.8) and drops to its smelters; long runs cross at z1.4 in the corridor at rows 59.9-60.7. Photons: in from (22.1, 79) through a coater into the west station, out down the west edge (x 0.6) to the colliders. Rods go up the east edge overhead into the east station. Proliferator: four lines from the middle station feed the station coaters; the production-area proliferator stubs are still open. Graphene stub (105.5, 29.78) still open.

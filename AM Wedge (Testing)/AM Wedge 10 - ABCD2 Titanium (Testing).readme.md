@@ -1,0 +1,4 @@
+<!-- dsp-readme-source-hash: ee4786c5183dbe5d -->
+# AM Wedge 10 - ABCD2 Titanium (Testing)
+
+Antimatter wedge (1/10 slice, 720 rods/min) A-D2: adds the titanium chain on row 29 west of the stack: 3 Ti alloy (x 8-14), 2 Ti ingot (x 33-36), 3 steel (x 39-45), 3 iron (x 52-58). Ti alloy is sprayed at x 4.9 and drops at x 1.1 onto the rods' alloy belt. Steel, Ti ingot and iron are sprayed at x 21.5 / 30 / 48.6. Input stubs (from the future west station's south ports, row 32.4): acid x 26, Ti ore x 27, iron ore x 28. Ore stubs from row 59.5: iron (magnets) 36.6, copper 60.6 / 72.6, iron 81.6. Still open: motor iron (20.5, 50.22); micro HPSi / copper at x 24.2-24.9; graphene (84.5, 29.78). Proliferator stubs at row 34.5 z1: x 5.9, 22.5, 31.0, 49.6; plus (98.8, 28), (87.8, 28.6), (89.5, 41.5), (89.5, 45.2), (92.5, 49.2), (99.2, 50.0).

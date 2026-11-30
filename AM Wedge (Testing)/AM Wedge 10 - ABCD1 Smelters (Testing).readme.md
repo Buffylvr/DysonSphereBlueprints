@@ -1,0 +1,4 @@
+<!-- dsp-readme-source-hash: f0406f5821519200 -->
+# AM Wedge 10 - ABCD1 Smelters (Testing)
+
+Antimatter wedge (1/10 slice, 720 rods/min) A+B+C+D1: adds the east smelters on rows 54 / 57 (lane 55.5): magnets 13 (x 39-57), copper 5 for the coils (x 63-69), copper 3 for the particle containers (x 75-78), iron 7 for the gears + circuit (x 84-93). Outputs run east along the corridor (rows 51.2-51.9) to sprayed K-east tracks (x 93-97.2, coaters row 49) and into the stack stubs. Ore stubs (unsprayed for now) come down from row 59.5: iron (magnets) x 36.6, copper x 60.6 / 72.6, iron x 81.6. Still open: motor iron (20.5, 50.22); micro HPSi / copper at x 24.2-24.9 rows 46.0 / 46.22; graphene (84.5, 29.78). Proliferator stubs: (98.8, 28, z1.4), (87.8, 28.6, z1), (89.5, 41.5, z2.4), (89.5, 45.2, z2.4), (92.5, 49.2, z2.4), (99.2, 50.0, z2.4).
