@@ -1,0 +1,4 @@
+<!-- dsp-readme-source-hash: bf227deb286bb2bb -->
+# AM Wedge - ABCDEFG1 Graphene (Testing)
+
+Antimatter wedge A-F + G1: 5 graphene plants (fire ice -> graphene + hydrogen) east of the east station. Fire ice now comes from the east station (port 0, sprayed); warpers moved to the middle station. Graphene is sprayed and runs down the east edge (x 122.6) to the particle containers (row 29.78). Hydrogen goes back into the east station (port 2) until the deuterium colliders are built. West block (user layout): west station at (27, 41) feeds the Ti chain from its south ports, the motor-iron smelters (row 38) and the HPSi smelters (row 43) from its east ports, the photon trunk from its west port; photons from the 160 band enter its top port through a coater at (26.25, 53). Copper ore for the row-43 copper smelters comes from the east station down x 37. Every ILS slot is still supply (test).

@@ -1,0 +1,4 @@
+<!-- dsp-readme-source-hash: 3c4b7680aab8d5a4 -->
+# AM Wedge 10 - ABCDE1 Stations (Testing)
+
+Antimatter wedge (1/10 slice, 720 rods/min) A-D + E1: three ILS (TEST: every slot is supply). West (27, 41): photons, Si, acid, Ti ore, iron ore - Ti chain, 8 HPSi (row 43, x 37-58), photons. Middle (35.6, 68): iron ore (motor iron 9 smelters rows 54/57 x 19-31, magnets, gear iron), proliferator (main line from port 5 along row 62), deuterium, coal, Dark Fog matrix. East (72.6, 68): copper (PC, coils, and 3 micro/circuit smelters at row 35 x 8-14 via the corridor and the west side), rods in at port 10 (sprayed at x 81), warpers, deuterium, fire ice. Every ore leaves through a coater (row 63); long runs cross at z1.4 in the corridor at rows 59.9-60.7. Photons: in down x 1.0 from (1, 79) through a coater into the west station, out down the west edge to the colliders. Graphene stub (84.5, 29.78) still open.
