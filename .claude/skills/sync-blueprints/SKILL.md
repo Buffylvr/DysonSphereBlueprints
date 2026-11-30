@@ -47,10 +47,12 @@ Destination: `C:\Users\buffy\dsp\dsp_blueprints` (this repo's root). Every comma
    git -C "C:/Users/buffy/dsp/dsp_blueprints" commit -m "$(cat <<'EOF'
    Sync blueprints from Dyson Sphere Program - <YYYY-MM-DD>
    
-   Co-Authored-By: Claude Sonnet 5 <noreply@anthropic.com>
+   <attribution lines>
    EOF
    )"
    ```
+
+   Replace `<attribution lines>` with the commit attribution lines the session's system reminder gives (e.g. `Co-Authored-By: <current model> <noreply@anthropic.com>` plus any `Claude-Session:` line). Don't hardcode a model name here: it goes stale.
 
 7. **Push**:
 
