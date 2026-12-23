@@ -1,6 +1,8 @@
-<!-- dsp-readme-source-hash: 842292e4d6646fe5 -->
+<!-- dsp-readme-source-hash: 6c65e6cd938ddaba -->
 # Everything Farm 5
 
-This is the 5th BP in the "Everything farm" series of blueprints. It requires the 300 facility blueprint technology and has belts that connect mid-air with the previous BP. If you're wondering why some drops from the previous BP aren't being sent to storage depots or PLS, it's because you haven't dropped this BP yet.
+This is the 5th in the "Everything Farm" series of BPs. It requires the 300 facility blueprint tech and super magnetic field generator tech due to the way belts are utlilized. The BP will attempt to make organic crystals from the plant fuel and logs drops in order to then make additional titanium crystals for yellow science. If you want to leverage that, you'll need to ship in water via logistics bot. That's impossible to BP given that water for every planet is different. 
 
-Like previous BPs in this series, it integrates with the previous ones and depends on them. As always, drops don't show up in the BAB filter and loot pool until you have researched them so if you aren't seeing a drop, check those two things first.
+Be aware that drops won't show up in the BAB filter until you have researched it. So if you're wondering why you aren't seeing titanium ingots or titanium crystals in the loot pool, make sure you have them researched in the tech tree. 
+
+The PLS do not have ships auto-set so you'll need to manually add them if you want them. Given the low throughput at low VU, I normally skip them here and simply put some in the PLS feeding my science build.

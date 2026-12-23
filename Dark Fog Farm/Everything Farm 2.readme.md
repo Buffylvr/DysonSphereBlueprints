@@ -1,6 +1,4 @@
-<!-- dsp-readme-source-hash: f8b2120045cc2761 -->
+<!-- dsp-readme-source-hash: b9e4416a5e3de488 -->
 # Everything Farm 2
 
-This is the second in the "Everything Farm" series of BPs. It requires the 150 facilities limit BP to be unlocked but requires no additional technologies compared to the first BP in the series. 
-
-You can use the Tesla towers as "anchor" points to properly drop this BP to the right of the first BAB from BP #1
+Add-on for Everything Farm 1: 25 extra laser turrets in the strip between neighbouring farms, plus 6 Tesla towers to power them. Two Tesla towers are alignment pieces that already exist in Everything Farm 1: paste so they sit exactly on the existing ones and the add-on is in place. Lasers stay > 40.25 m from every kept camp, including the copies 36 deg either side, so 10 still fit per hemisphere.

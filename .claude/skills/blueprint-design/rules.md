@@ -79,6 +79,12 @@ The single list of rules for every blueprint I generate, whatever it builds (ant
   - Plan the ground route first. Rise only as far as needed: about z 1.4 hops, and z 5–6 runs over the low parts of machines.
   - Never route over tall machines (13 m colliders and the like). Go around them, or move a machine to open a ground-level exit.
   - "A belt at z 27 can be built" is not permission to route high. *user 2026-11-28*
+- **[DESIGN] Belt crossings use whole levels, one level per tier: z 1 over a ground belt, z 2 over a z 1 belt, z 3 and so on.**
+  - The Dark Fog farm series stacks crossings over several levels, and uses whole numbers only, never halves (user 2026-12-22).
+  - Lift in whole steps on a plain straight node: not on a node a sorter feeds, and not on a band-edge jog.
+  - Runs are straight, along rows or columns. Use diagonal or twisted runs only when nothing else fits.
+  - The user's hand fix of Everything Farm 2 (2026-12-22) crossed two belts at z 1, starting the climb two cells back on the straight run.
+  - My version stacked 0 → 1 → 1.5 on the sorter-fed node and crossed the 200/160 band edge while raised. It pasted, but it was "oddly twisted", which vanilla allows but is very hard to build by hand.
 - **[PASTE] Height limits seen in Yellow 350:**
   - belts over towers need z ≥ 6.3 m (towers are 5.8 m);
   - raised belts must clear quantum chemical plant boxes (x −4.0..+4.3 m, z −1.6..+2.8 m at yaw 0, top 6.6).

@@ -1,4 +1,6 @@
-<!-- dsp-readme-source-hash: 5df88b7c3aa14f6d -->
+<!-- dsp-readme-source-hash: 7a8efe02b90c9be1 -->
 # Everything Farm 3
 
-This is the 3rd in the "Everything Farm" series and all it does is drop Logistics Depots and Logistic bots on the boxes dropped in the previous two BPs. Ensure you have 20 depots and 200 bots in inventory before dropping it.
+This is the third in the "Everything Farm" series of BPs. It requires the 150 facilities limit BP to be unlocked but requires no additional technologies compared to the first BP in the series. 
+
+There is no anchor point but this BP is dropped directly to the right of Everything Farm 1 along the tropical line.

@@ -1,6 +1,6 @@
-<!-- dsp-readme-source-hash: fe022068d4aadb87 -->
+<!-- dsp-readme-source-hash: e2d619a14f526ca4 -->
 # Everything Farm 6
 
-This is the 6th BP in the "Everything Farm" series of blueprints. While not the last BP, it is the last one that controls drops from the loot pool. This will handle through all the level 24 Dark Fog drops. One slight different from previous versions of this BP - it doesn't directly tie into the previous ones, but does use the signal towers and laser turrets as "anchors" to ensure the the BP lines up properly when you place it. 
+This is the 6th BP in the "Everything farm" series of blueprints. It requires the 300 facility blueprint technology and has belts that connect mid-air with the previous BP. If you're wondering why some drops from the previous BP aren't being sent to storage depots or PLS, it's because you haven't dropped this BP yet.
 
-It does also place a shield generator with each one. If you place 22 of these on a planet it also happens to give you the 100% shield bonus achievement.
+Like previous BPs in this series, it integrates with the previous ones and depends on them. As always, drops don't show up in the BAB filter and loot pool until you have researched them so if you aren't seeing a drop, check those two things first.
